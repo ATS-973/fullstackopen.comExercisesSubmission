@@ -26,12 +26,12 @@
         server-->>browser : main.js
         deactivate server
     
-        Note right of browser : The browser starts to execute the JavaScript instructions
+        Note left of browser : The browser starts to execute the JavaScript instructions
     
         browser->>server : GET https://studies.cs.helsinki.fi/exampleapp/data.json
         activate server
         server-->>browser : [{"content":"HTML is easy","date":"2019-05-23T17:30:31.098Z"},{"content":"Browser ...}]
         deactivate server
     
-        Note right of browser : The browser executes the event handler to display notes
+        Note left of browser : The browser executes the event handler to display notes
 ```
